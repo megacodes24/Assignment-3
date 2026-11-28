@@ -30,23 +30,25 @@ Use a dedicated test wallet funded with Sepolia ETH for gas. Keep `.env` and you
 
 ## Contract addresses (Ethereum Sepolia)
 
-| Contract | Address |
-|---|---|
-| MockUSDC | [`0xa162b429B0b63CD74DC7218F57e8589a88c86a08`](https://sepolia.etherscan.io/address/0xa162b429B0b63CD74DC7218F57e8589a88c86a08) |
-| LandToken | [`0x31bBeE7581fBF06fc5185eA74DF06e222bCAc568`](https://sepolia.etherscan.io/address/0x31bBeE7581fBF06fc5185eA74DF06e222bCAc568) |
-| LandPool | [`0x8F507d51c78444AB9534b103BdbDa5C03e83e36E`](https://sepolia.etherscan.io/address/0x8F507d51c78444AB9534b103BdbDa5C03e83e36E) |
+| Contract | Address | Deployment transaction |
+|---|---|---|
+| MockUSDC | [`0x8c49f6f38cf8EE8c25cAb3d36DE9F9A55a053c36`](https://sepolia.etherscan.io/address/0x8c49f6f38cf8EE8c25cAb3d36DE9F9A55a053c36) | [0xf2415038...3fb30895](https://sepolia.etherscan.io/tx/0xf241503816f67cbb07fe7997c4f0906d12786810431ce0618ef75d9c3fb30895) |
+| LandToken | [`0x569cC96125B38A63De0Fed58b9022BD5A728F3c9`](https://sepolia.etherscan.io/address/0x569cC96125B38A63De0Fed58b9022BD5A728F3c9) | [0xd2dd0373...482d6036](https://sepolia.etherscan.io/tx/0xd2dd0373b60c60976cd62ee5180cc93301ca1ab874345ff1218b2b6c482d6036) |
+| LandPool | [`0x189E706e238B1a8c6443a3F0051e94f5F320d176`](https://sepolia.etherscan.io/address/0x189E706e238B1a8c6443a3F0051e94f5F320d176) | [0x103c83cf...8ab6b3ac](https://sepolia.etherscan.io/tx/0x103c83cfec2f15d13c269deb577ee3668505ac56549a479299e6f2c18ab6b3ac) |
+
+Pool wiring by the deployment script: MockUSDC `setPool` [0x4c2aff67...38728045](https://sepolia.etherscan.io/tx/0x4c2aff6741b619243fd9f614599c8da533c9533532039363327a69e338728045), LandToken `setPool` [0xddc33d35...339c826a](https://sepolia.etherscan.io/tx/0xddc33d3541007247543154532aeacfd7c499f231c6494d2b628ffefd339c826a).
 
 ## Demonstration transactions (Sepolia Etherscan)
 
 | Step | Transaction |
 |---|---|
-| Initialize pool (Add initial liquidity) | [0x77da4c4b...0d6a5aa3](https://sepolia.etherscan.io/tx/0x77da4c4bde9e1103d9008024ddc742989740c49c2f364c0ca9b542720d6a5aa3) |
-| Request 100 mock USDC | [0x3b4ce7e5...cf2d09f73](https://sepolia.etherscan.io/tx/0x3b4ce7e5be68e55fa2c40091ab36bfe6f3c370c33f278952bbbaf70cf2d09f73) |
-| Approve 20 mock USDC (buy approval) | [0x36654c43...1dc071574](https://sepolia.etherscan.io/tx/0x36654c43371743dceb33c86f113854ae72852c9a52cc42f182b248f1dc071574) |
-| **Buy 20 LAND** | [0x5c64ad44...dea885678](https://sepolia.etherscan.io/tx/0x5c64ad44dd91fb11475286741a9865a0ea2435db6116d52daa76575dea885678) |
-| **Year change (Advance 5 Years)** | [0x00bfebfc...7433cdd4](https://sepolia.etherscan.io/tx/0x00bfebfc488adf02fa6e17e2900eee874b94f90e641c35b3377f4e5f7433cdd4) |
-| Approve 20 LAND (sell approval) | [0xc276779b...37dac176](https://sepolia.etherscan.io/tx/0xc276779bf07c4f5de6f6a5b7f8a28dfcaf52c765b56d573d7f88b44e37dac176) |
-| **Sell 20 LAND** | [0x742ba361...c460a5a](https://sepolia.etherscan.io/tx/0x742ba3619fd979bed62ccb8367f3613ceb136db9cb48ae2dce41a2660c460a5a) |
+| Initialize pool (Add USDC + LAND to pool) | [0x4e6a4975...47105c87](https://sepolia.etherscan.io/tx/0x4e6a4975baa915f08e8d5607f4b6b0711d1855fd348c137bcfbbed3047105c87) |
+| Request 100 mock USDC | [0x0582f9e4...014c789a](https://sepolia.etherscan.io/tx/0x0582f9e4d29c78b6e4c73b4d77bb5b2a51f3ebf4297c9a4c532f5ba2014c789a) |
+| Approve 20 mock USDC (buy approval) | [0x6f2a9b58...f10e1ed2](https://sepolia.etherscan.io/tx/0x6f2a9b58c80666ae4f1199f8dcdd05877d8769f11c7076b559f467c9f10e1ed2) |
+| **Buy 20 LAND** | [0x634bb678...acfdc8af](https://sepolia.etherscan.io/tx/0x634bb67881c11100dd262536ea37972fbe170bc9f0c4bfb9e8bd936facfdc8af) |
+| **Year change (Advance 5 Years)** | [0xac4f16f8...a23b1f55](https://sepolia.etherscan.io/tx/0xac4f16f8286a3a5b3d655723b11729b3dbf1ea8e1f5c856a8128d6d4a23b1f55) |
+| Approve 20 LAND (sell approval) | [0xe5806f90...026e0094](https://sepolia.etherscan.io/tx/0xe5806f90813659128041a3168e4244671436caa7912162bc2172fc5a026e0094) |
+| **Sell 20 LAND** | [0xbeea520d...0b163038](https://sepolia.etherscan.io/tx/0xbeea520dae01e891b7bc2e24c01fadd4e1512aed65765d788b670dee0b163038) |
 
 ## Demo video
 
@@ -54,7 +56,7 @@ Use a dedicated test wallet funded with Sepolia ETH for gas. Keep `.env` and you
 
 ## Observed balances during the demonstration
 
-All USDC amounts are mock USDC. Wallet balances were shown in the app; pool balances follow from the same transactions (the pool's token transfers are visible on each Etherscan link).
+All USDC amounts are mock USDC. These are the wallet and pool balances shown in the app during the recording (the app was customized to display the pool's reserves next to the wallet).
 
 | Stage | Wallet USDC | Wallet LAND | Pool USDC | Pool LAND |
 |---|---:|---:|---:|---:|
@@ -70,18 +72,9 @@ Returning to the Year 0 view afterwards only changed the displayed (historical) 
 
 The 100 mock USDC paid for the sale comes from the pool's own mock USDC reserves; no new USDC is minted, since the total supply stays fixed at 1,000. When I sold 20 LAND at Year 5, the pool took back the 20 LAND (its LAND reserve went from 80 to 100) and paid out 20 × 5 = 100 mock USDC, so its USDC reserve fell from 920 to 820. Overall the pool funded my 80 mock USDC profit: I bought at 1 mock USDC per LAND and sold at 5.
 
-## Implementation notes
-
-- `MockUSDC` (6 decimals) and `LandToken` (0 decimals) start with zero supply. Only the admin can bind each token to a nonzero pool **contract**, exactly once, and only that pool can mint the fixed supply (1,000 mock USDC / 100 LAND), exactly once, directly to itself.
-- `LandPool.initializeLiquidity()` (admin only, Year 0, once) mints both supplies in one transaction, so if either mint fails the whole transaction reverts and both supplies and `liquidityInitialized` roll back.
-- `requestUsdc` (admin only, after initialization) transfers exactly the requested base units from the pool's reserves and never mints; it rejects zero amounts and amounts above the reserve.
-- `pricePerLand()` returns mock USDC base units per whole LAND: `1 * 10**6` at Year 0 and `5 * 10**6` at Year 5.
-- `buy` (Year 0 only) and `sell` (Year 5 only) check the quantity, reserves, wallet balance and allowance, then move both tokens in one atomic transaction using `SafeERC20`. Failures revert with readable messages (for example `LandPool: approve more mock USDC`), which the frontend displays.
-- `advanceFiveYears` (admin only, after initialization, once) changes only the year and price; no tokens move.
-
 ## Test results
 
-`npm test` runs 15 tests in `test/LandPool.ts`, covering initial state, constructor and permission checks, one-time minting, initialization rollback, USDC requests, buying, year advancement, selling, and every failure case (with balances checked to be unchanged after failed trades).
+`npm test` output (all 15 scenarios in `test/LandPool.ts`):
 
 ```
 > hardhat test

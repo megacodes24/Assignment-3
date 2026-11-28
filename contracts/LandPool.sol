@@ -18,8 +18,8 @@ contract LandPool {
     error NotImplemented();
 
     // Prices in mock USDC base units (6 decimals) per whole LAND (0 decimals).
-    uint256 public constant YEAR_0_PRICE = 1 * 10 ** 6;
-    uint256 public constant YEAR_5_PRICE = 5 * 10 ** 6;
+    uint256 private constant YEAR_0_PRICE = 1 * 10 ** 6;
+    uint256 private constant YEAR_5_PRICE = 5 * 10 ** 6;
 
     event LiquidityInitialized(uint256 usdcAmount, uint256 landAmount);
     event UsdcRequested(address indexed to, uint256 usdcAmount);

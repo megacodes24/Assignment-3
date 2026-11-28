@@ -10,7 +10,7 @@ contract MockUSDC is ERC20 {
     error NotImplemented();
 
     // Fixed supply: 1,000 mock USDC with 6 decimals.
-    uint256 public constant INITIAL_SUPPLY = 1_000 * 10 ** 6;
+    uint256 private constant INITIAL_SUPPLY = 1_000 * 10 ** 6;
 
     constructor(address adminAddress) ERC20("Mock USDC", "mUSDC") {
         require(adminAddress != address(0), "MockUSDC: zero admin");

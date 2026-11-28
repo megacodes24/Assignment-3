@@ -10,7 +10,7 @@ contract LandToken is ERC20 {
     error NotImplemented();
 
     // Fixed supply: 100 whole LAND (0 decimals).
-    uint256 public constant INITIAL_SUPPLY = 100;
+    uint256 private constant INITIAL_SUPPLY = 100;
 
     constructor(address adminAddress) ERC20("Land Token", "LAND") {
         require(adminAddress != address(0), "LandToken: zero admin");
