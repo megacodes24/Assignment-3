@@ -52,7 +52,12 @@ Pool wiring by the deployment script: MockUSDC `setPool` [0x4c2aff67...38728045]
 
 ## Demo video
 
-- **Recording:** `Assignment3_demo_mz4156.mp4` (submitted separately as an MP4 file)
+- **Recording:** `Assignment3_demo_mz4156.mp4` (Also submitted separately as an MP4 file on Brightspace)
+  
+
+https://github.com/user-attachments/assets/d8170f93-d41d-4909-9413-d66a761c9cb4
+
+
 
 ## Observed balances during the demonstration
 
